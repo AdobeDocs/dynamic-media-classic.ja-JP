@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Implementation
 source-git-commit: b6221d5efb5aecba4c9081939487591676dd3d23
 workflow-type: tm+mt
-source-wordcount: 856
+source-wordcount: '856'
 ht-degree: 0%
-
 ---
-
 # Adobe Analyticsにログオンします{#log-in-to-adobe-analytics}
 
 自分がAdobe AnalyticsのWeb サービスアクセスグループのメンバーであることを確認します。 Adobe Analytics レポートを設定し、Adobe Analytics レポート変数をAdobe Dynamic Media Classic イベントに一致させるには、ログインする前に、この手順を完了してください。 このグループのメンバーは、指定されたレポートスイート内のすべてのレポートにアクセスできます。 インターフェイスで設定された権限に関係なく、Experience Cloud Web Services APIを使用してこのアクションを実行します。 グループにメンバーを追加するには、Adobe Analyticsで、**[!UICONTROL 管理ツール]** > **[!UICONTROL ユーザー管理]** > **[!UICONTROL グループを編集]**&#x200B;に移動します。
@@ -84,7 +82,7 @@ Dynamic Media ClassicとAdobe Analytics OAuthを統合します。 Dynamic Media
 1. ナビゲーションパネルのAdobe Analytics ページの左側の&#x200B;**[!UICONTROL 資格情報]**&#x200B;で、**[!UICONTROL OAuth Web]**&#x200B;を選択します。
 1. **[!UICONTROL 資格情報の詳細]**&#x200B;で、次の操作を行います。
    * **[!UICONTROL クライアント ID]**&#x200B;で、**[!UICONTROL コピー]**&#x200B;を選択して値をコピーします。 この値は、Dynamic Media Classic デスクトップアプリケーションの後続のAnalytics設定に必要です。
-   * **[!UICONTROL クライアントシークレット]**&#x200B;で、**[!UICONTROL クライアントシークレットの取得]**&#x200B;を選択して、関連付けられた値を表示します。 値をコピーするには、**[!UICONTROL コピー]**&#x200B;を選択します。 この値は、Dynamic Media Classic デスクトップアプリケーションの後続のAdobe Analytics設定に必要です。
+   * **[!UICONTROL クライアントシークレット]**&#x200B;で、**[!UICONTROL クライアントシークレットの取得]**&#x200B;を選択して、関連付けられた値を表示します。 値をコピーするには、Select **[!UICONTROL コピー]**&#x200B;してください。 この値は、Dynamic Media Classic デスクトップアプリケーションの後続のAdobe Analytics設定に必要です。
 
 ## Adobe Dynamic Media ClassicでのAdobe Analyticsの設定 {#configure-analytics-in-dmc}
 
@@ -115,7 +113,7 @@ Dynamic Media ClassicとAdobe Analytics OAuthを統合します。 Dynamic Media
    >
    >デフォルトでは、**[!UICONTROL COMPANIES]**&#x200B;と&#x200B;**[!UICONTROL SUITES]**&#x200B;の両方のドロップダウンリストが空であることをユーザーは認識しておく必要があります。 そのため、ユーザーは各リストから値を選択する必要があります。
 
-1. 設定を保存できるように、**[!UICONTROL OK]**&#x200B;を選択します。
+1. Select **[!UICONTROL OK]**&#x200B;で設定を保存できます。
 
    >[!NOTE]
    >
